@@ -87,6 +87,21 @@
   }
   .masthead .facts { grid-column: 1 / -1; }
 
+  /* Byline */
+  .byline { grid-column: 1; margin-top: clamp(18px, 2.4vw, 28px); font-family: var(--sans); }
+  .byline .byline-tag {
+    font-size: 11px; font-weight: 500; letter-spacing: .09em; text-transform: uppercase;
+    color: var(--grey); margin-bottom: 9px;
+  }
+  .byline .byline-tag b { color: var(--ink); font-weight: 700; }
+  .byline ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 28px; }
+  .byline li { display: flex; align-items: baseline; gap: 7px; font-size: 13.5px; color: var(--ink); }
+  .byline li b { font-weight: 600; letter-spacing: -.005em; }
+  .byline li span {
+    font-size: 12px; color: var(--grey);
+    font-variant-numeric: tabular-nums; letter-spacing: .01em;
+  }
+
   /* QR card in the masthead */
   .hero-qr { grid-column: 2; grid-row: 2; justify-self: end; width: 132px; }
   .hero-qr .qr-label {
@@ -415,10 +430,12 @@
 
   /* ===== References ===== */
   .refs { list-style: none; padding: 0; margin: 0; counter-reset: ref; }
-  .refs li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .refs li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
   .refs li:last-child { border-bottom: none; }
-  .refs .src { display: block; color: var(--ink); font-size: 13.5px; }
-  .refs .why { display: block; color: var(--grey); font-size: 12px; margin-top: 3px; }
+  .refs .src {
+    display: block; color: var(--ink); font-size: 13.5px; line-height: 1.65;
+    padding-left: 1.6em; text-indent: -1.6em;
+  }
   .refs a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
   .refs a:hover { border-bottom-color: var(--ink); }
 
@@ -528,8 +545,18 @@
 <header class="masthead">
   <h1 class="display">Does Smart Partner<br>actually improve<br>EAP error correction?</h1>
   <p class="lede">
-    Thirty-six XJTLU Year 1 students corrected the same EAP paragraph, which contained eight embedded grammar and vocabulary errors. Half worked with Smart Partner; the other half revised on their own. Afterwards everyone sat a transfer test on unseen items of the same error types. We report what they got right, not how they felt about the tool.
+    Thirty-six XJTLU Year 1 students corrected the same EAP paragraph, which contained eight embedded grammar and vocabulary errors. Half worked with Smart Partner; the other half revised on their own. Afterwards everyone sat a transfer test on unseen items of the same error types.     We report what they got right, not how they felt about the tool.
   </p>
+
+  <div class="byline">
+    <div class="byline-tag"><b>Group C</b> · Y1 EAP Project</div>
+    <ul>
+      <li><b>Zhihao Qian</b><span>2684945</span></li>
+      <li><b>Peiyang Li</b><span>2684947</span></li>
+      <li><b>Xiaohan Zhang</b><span>2686368</span></li>
+      <li><b>Shengxi Jin</b><span>2693456</span></li>
+    </ul>
+  </div>
 
   <aside class="hero-qr">
     <div class="qr-label">Smart Partner</div>
@@ -685,7 +712,7 @@
       <ol class="plan">
         <li><b>Stratified randomisation</b> — allocated within level strata (low, pre-intermediate, intermediate, advanced); the realised design is perfectly balanced, χ²(3) = 0.000, <i>p</i> = 1.000.</li>
         <li><b>Baseline equivalence</b> — no group differences in pre-task confidence (<i>p</i> = .537), prior Smart Partner use (<i>p</i> = .275) or prior generative-AI use (<i>p</i> = .791), Mann–Whitney tests.</li>
-        <li><b>Fixed answer key</b> — partial-credit scoring replaces rater judgement entirely; no rater blinding procedure is needed because scoring is mechanical, and no reliability coefficient has to be reported (cf. Koo &amp; Li, 2016).</li>
+        <li><b>Fixed answer key</b> — partial-credit scoring replaces rater judgement entirely; no rater blinding procedure is needed because scoring is mechanical, and no reliability coefficient has to be reported (Koo &amp; Li, 2016).</li>
         <li><b>Held-constant materials</b> — same paragraph, same eight embedded errors, same transfer items, same time frame for both conditions.</li>
       </ol>
     </div>
@@ -1201,64 +1228,49 @@
 
       <ol class="refs">
         <li>
-          <span class="src">Bitchener, J., &amp; Knoch, U. (2010). The contribution of written corrective feedback to language development: A ten month investigation. <i>Applied Linguistics, 31</i>(2), 193–214. <a href="https://doi.org/10.1093/applin/amp016">https://doi.org/10.1093/applin/amp016</a></span>
-          <span class="why">— Written corrective feedback produces gains that persist over time; the case for a delayed transfer test in the next round.</span>
+          <span class="src">Bitchener, J., &amp; Knoch, U. (2010). The contribution of written corrective feedback to language development: A ten month investigation. <i>Applied Linguistics</i>, <i>31</i>(2), 193–214. <a href="https://doi.org/10.1093/applin/amp016">https://doi.org/10.1093/applin/amp016</a></span>
         </li>
         <li>
-          <span class="src">Braun, V., &amp; Clarke, V. (2006). Using thematic analysis in psychology. <i>Qualitative Research in Psychology, 3</i>(2), 77–101. <a href="https://doi.org/10.1191/1478088706qp063oa">https://doi.org/10.1191/1478088706qp063oa</a></span>
-          <span class="why">— Thematic coding procedure for the open-ended answers and interview transcripts (analysis pending).</span>
+          <span class="src">Braun, V., &amp; Clarke, V. (2006). Using thematic analysis in psychology. <i>Qualitative Research in Psychology</i>, <i>3</i>(2), 77–101. <a href="https://doi.org/10.1191/1478088706qp063oa">https://doi.org/10.1191/1478088706qp063oa</a></span>
         </li>
         <li>
           <span class="src">Cohen, J. (1988). <i>Statistical power analysis for the behavioral sciences</i> (2nd ed.). Lawrence Erlbaum Associates.</span>
-          <span class="why">— Benchmark for reading Cohen's d; the observed 0.42 sits below the conventional medium effect, which is why the advantage is reported as suggestive rather than proven.</span>
         </li>
         <li>
           <span class="src">Creswell, J. W., &amp; Creswell, J. D. (2018). <i>Research design: Qualitative, quantitative, and mixed methods approaches</i> (5th ed.). SAGE.</span>
-          <span class="why">— Overall framework for mixed-methods design and a checklist of validity threats.</span>
         </li>
         <li>
-          <span class="src">Ellis, R. (2009). A typology of written corrective feedback types. <i>ELT Journal, 63</i>(2), 97–107. <a href="https://doi.org/10.1093/elt/ccn023">https://doi.org/10.1093/elt/ccn023</a></span>
-          <span class="why">— Names the feedback types the study can and cannot claim to test; the paragraph task targets direct, focused correction only.</span>
+          <span class="src">Ellis, R. (2009). A typology of written corrective feedback types. <i>ELT Journal</i>, <i>63</i>(2), 97–107. <a href="https://doi.org/10.1093/elt/ccn023">https://doi.org/10.1093/elt/ccn023</a></span>
         </li>
         <li>
-          <span class="src">Ellis, R., Loewen, S., &amp; Erlam, R. (2006). Implicit and explicit corrective feedback and the acquisition of L2 grammar. <i>Studies in Second Language Acquisition, 28</i>(2), 339–368. <a href="https://doi.org/10.1017/S0272263106060141">https://doi.org/10.1017/S0272263106060141</a></span>
-          <span class="why">— Corrective feedback and L2 grammar learning; the main basis for using error correction as the task vehicle.</span>
+          <span class="src">Ellis, R., Loewen, S., &amp; Erlam, R. (2006). Implicit and explicit corrective feedback and the acquisition of L2 grammar. <i>Studies in Second Language Acquisition</i>, <i>28</i>(2), 339–368. <a href="https://doi.org/10.1017/S0272263106060141">https://doi.org/10.1017/S0272263106060141</a></span>
         </li>
         <li>
           <span class="src">Field, A. (2018). <i>Discovering statistics using IBM SPSS Statistics</i> (5th ed.). SAGE.</span>
-          <span class="why">— Procedure reference for the SPSS output in Section 7: independent-samples t, Mann–Whitney U, Fisher's exact, χ² and Pearson r.</span>
         </li>
         <li>
           <span class="src">Fowler, F. J. (2014). <i>Survey research methods</i> (5th ed.). SAGE.</span>
-          <span class="why">— Item wording and sources of self-report bias; defines the limits of what the confidence and effort ratings can support.</span>
         </li>
         <li>
-          <span class="src">Hattie, J., &amp; Timperley, H. (2007). The power of feedback. <i>Review of Educational Research, 77</i>(1), 81–112. <a href="https://doi.org/10.3102/003465430298487">https://doi.org/10.3102/003465430298487</a></span>
-          <span class="why">— Feedback-level theory: why AI feedback should be judged by what learners do next, not by how they rate it.</span>
+          <span class="src">Hattie, J., &amp; Timperley, H. (2007). The power of feedback. <i>Review of Educational Research</i>, <i>77</i>(1), 81–112. <a href="https://doi.org/10.3102/003465430298487">https://doi.org/10.3102/003465430298487</a></span>
         </li>
         <li>
-          <span class="src">Kohnke, L., Moorhouse, B. L., &amp; Zou, D. (2023). ChatGPT for language teaching and learning. <i>RELC Journal, 54</i>(2), 537–550. <a href="https://doi.org/10.1177/00336882231162868">https://doi.org/10.1177/00336882231162868</a></span>
-          <span class="why">— Positions Smart Partner as one instance of generative AI in language education, and sets out the risks (over-reliance, unverified output) this evaluation is designed to probe.</span>
+          <span class="src">Kohnke, L., Moorhouse, B. L., &amp; Zou, D. (2023). ChatGPT for language teaching and learning. <i>RELC Journal</i>, <i>54</i>(2), 537–550. <a href="https://doi.org/10.1177/00336882231162868">https://doi.org/10.1177/00336882231162868</a></span>
         </li>
         <li>
-          <span class="src">Koo, T. K., &amp; Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. <i>Journal of Chiropractic Medicine, 15</i>(2), 155–163. <a href="https://doi.org/10.1016/j.jcm.2016.02.012">https://doi.org/10.1016/j.jcm.2016.02.012</a></span>
-          <span class="why">— Reliability reporting standards; the fixed answer key was chosen partly to sidestep rater-reliability problems.</span>
+          <span class="src">Koo, T. K., &amp; Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. <i>Journal of Chiropractic Medicine</i>, <i>15</i>(2), 155–163. <a href="https://doi.org/10.1016/j.jcm.2016.02.012">https://doi.org/10.1016/j.jcm.2016.02.012</a></span>
         </li>
         <li>
-          <span class="src">Paas, F., Tuovinen, J. E., Tabbers, H., &amp; Van Gerven, P. W. M. (2003). Cognitive load measurement as a means to advance cognitive load theory. <i>Educational Psychologist, 38</i>(1), 63–71. <a href="https://doi.org/10.1207/S15326985EP3801_8">https://doi.org/10.1207/S15326985EP3801_8</a></span>
-          <span class="why">— Mental-effort rating scale, adapted for the 1–20 effort item.</span>
+          <span class="src">Paas, F., Tuovinen, J. E., Tabbers, H., &amp; Van Gerven, P. W. M. (2003). Cognitive load measurement as a means to advance cognitive load theory. <i>Educational Psychologist</i>, <i>38</i>(1), 63–71. <a href="https://doi.org/10.1207/S15326985EP3801_8">https://doi.org/10.1207/S15326985EP3801_8</a></span>
         </li>
         <li>
-          <span class="src">Shintani, N., Ellis, R., &amp; Suzuki, W. (2014). Effects of written feedback and revision on second language writing accuracy. <i>Language Teaching Research, 18</i>(2), 217–239. <a href="https://doi.org/10.1177/1362168813509907">https://doi.org/10.1177/1362168813509907</a></span>
-          <span class="why">— Effects of feedback-driven revision on L2 writing accuracy; supports measuring what revision actually changes.</span>
+          <span class="src">Shintani, N., Ellis, R., &amp; Suzuki, W. (2014). Effects of written feedback and revision on second language writing accuracy. <i>Language Teaching Research</i>, <i>18</i>(2), 217–239. <a href="https://doi.org/10.1177/1362168813509907">https://doi.org/10.1177/1362168813509907</a></span>
         </li>
         <li>
-          <span class="src">Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. <i>Cognitive Science, 12</i>(2), 257–285. <a href="https://doi.org/10.1207/s15516709cog1202_4">https://doi.org/10.1207/s15516709cog1202_4</a></span>
-          <span class="why">— Cognitive load theory; frames the effort cost of AI-assisted versus independent correction.</span>
+          <span class="src">Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. <i>Cognitive Science</i>, <i>12</i>(2), 257–285. <a href="https://doi.org/10.1207/s15516709cog1202_4">https://doi.org/10.1207/s15516709cog1202_4</a></span>
         </li>
         <li>
-          <span class="src">VanLehn, K. (2011). The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems. <i>Educational Psychologist, 46</i>(4), 197–221. <a href="https://doi.org/10.1080/00461520.2011.611369">https://doi.org/10.1080/00461520.2011.611369</a></span>
-          <span class="why">— Puts a realistic ceiling on what an AI tutor can be expected to add over unsupported practice, which is the scale against which the +0.73 gap should be read.</span>
+          <span class="src">VanLehn, K. (2011). The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems. <i>Educational Psychologist</i>, <i>46</i>(4), 197–221. <a href="https://doi.org/10.1080/00461520.2011.611369">https://doi.org/10.1080/00461520.2011.611369</a></span>
         </li>
       </ol>
     </div>
