@@ -355,6 +355,22 @@
   }
   @media (max-width: 760px) { .cond-grid { grid-template-columns: 1fr; gap: 0; } .cond + .cond { margin-top: 28px; } }
 
+  /* ===== Task materials (full text) ===== */
+  .mat {
+    background: var(--wash); padding: 16px 20px; margin-top: 12px;
+    font-size: 13.5px; line-height: 1.78;
+  }
+  .mat > b {
+    display: block; font-size: 12px; font-weight: 600; letter-spacing: .02em;
+    color: var(--grey); margin-bottom: 7px;
+  }
+  .mat p { font-size: inherit; line-height: inherit; max-width: none; margin: 0; }
+  .mat .item { padding: 8px 0; border-bottom: 1px solid var(--rule); }
+  .mat .item:last-child { border-bottom: none; padding-bottom: 0; }
+  .mat .item i { font-style: normal; color: var(--grey); font-size: 12.5px; display: block; margin-top: 4px; }
+  .mat .item em { font-style: normal; text-decoration: underline; text-underline-offset: 2px; }
+  .mat-table .stat { white-space: normal; }
+
   /* ===== QR codes ===== */
   .qr-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(20px, 3vw, 34px); margin-top: 16px; }
   .qr-card {
@@ -762,6 +778,52 @@
           <p>Partial credit per error (0 = error not found, 1 = found but not corrected, 2 = found and corrected) against a fixed answer key: correction 0–16, transfer 0–10. A parallel binary code flags whether the revision introduced at least one <b>new error</b>.</p>
         </div>
       </div>
+
+      <div class="sub-h">Materials · full text</div>
+      <p>
+        Both documents below are reproduced word for word from the task pack handed to participants, so the eight embedded errors and the five transfer items can be checked against the scores reported later. Nothing was reworded for this page.
+      </p>
+
+      <div class="mat">
+        <b>Correction paragraph · participant version (150 words, 8 target errors)</b>
+        <p>Universities should permits students to use generative AI on assessed work only when the purpose and limits of that use are clearly defined. Generative AI can help learners generate ideas, reorganise arguments, and identification weaknesses in a draft. However, unrestricted access may encourage students to replace their own reasoning with machine-generated text. Institutions therefore need rules that distinguish acceptable assistance with academic misconduct. For example, university could require students to acknowledge which tools they used, describe how those tools contributed, and explain the final decisions in their own words. Clear guidance would also reduce a lot of inconsistencies between departments. Despite enforcement may be difficult, accurate disclosure remains preferable to an outright ban. A balanced policy should support learning. While protecting academic standards, and it should be reviewed as the technology develops. Such a policy is more likely to be accepted if staff and students are involved in its development.</p>
+      </div>
+
+      <div class="mat">
+        <b>Correction paragraph · corrected version (fixed answer key)</b>
+        <p>Universities should <em>permit</em> students to use generative AI <em>in</em> assessed work only when the purpose and limits of that use are clearly defined. Generative AI can help learners generate ideas, reorganise arguments, and <em>identify</em> weaknesses in a draft. However, unrestricted access may encourage students to replace their own reasoning with machine-generated text. Institutions therefore need rules that distinguish acceptable assistance <em>from</em> academic misconduct. For example, <em>a</em> university could require students to acknowledge which tools they used, describe how those tools contributed, and explain the final decisions in their own words. Clear guidance would also reduce <em>many</em> inconsistencies between departments. <em>Although</em> enforcement may be difficult, accurate disclosure remains preferable to an outright ban. A balanced policy should support learning <em>while</em> protecting academic standards, and it should be reviewed as the technology develops. Such a policy is more likely to be accepted if staff and students are involved in its development.</p>
+      </div>
+
+      <p style="margin-top:14px">
+        The eight target errors, in order of appearance: modal + base verb (<i>permits</i>), preposition choice (<i>on</i> → <i>in</i>), word form inside a list (<i>identification</i>), dependent preposition (<i>with</i> → <i>from</i>), missing article (<i>university</i>), informal quantifier (<i>a lot of</i>), subordinating conjunction (<i>Despite</i>), and a sentence-boundary fault (<i>support learning. While protecting …</i>). Each is scored 0 / 1 / 2 under the rubric above, giving the 0–16 correction total.
+      </p>
+
+      <div class="mat">
+        <b>Unseen transfer test · five items, no AI available</b>
+        <div class="item">1 &nbsp;The number of students who use generative AI for academic writing <em>have</em> increased rapidly in recent years.</div>
+        <div class="item">2 &nbsp;The survey asked participants <em>whether did they check</em> AI-generated references before submitting their work.</div>
+        <div class="item">3 &nbsp;AI feedback can help students notice recurring errors, revise their drafts more independently, and <em>developing</em> greater awareness of academic style.</div>
+        <div class="item">4 &nbsp;It is important to distinguish reliable information <em>with</em> information that appears convincing but lacks supporting evidence.</div>
+        <div class="item">5 &nbsp;AI tools can provide immediate feedback<em>, students must</em> still decide whether the suggestions are accurate.</div>
+      </div>
+
+      <p style="margin-top:14px">
+        Each item isolates one of the error types practised in the paragraph, so a score here reflects carry-over rather than re-reading the same text.
+      </p>
+
+      <table class="stats-table mat-table">
+        <thead>
+          <tr><th>Item</th><th>Probable answer</th><th>Error type</th><th>Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td class="stat">have → has</td><td>Subject–verb agreement</td><td>The head noun is the singular "The number", not the plural "students".</td></tr>
+          <tr><td>2</td><td class="stat">did they check → they checked</td><td>Embedded question order</td><td>A "whether" clause takes statement word order, not question order.</td></tr>
+          <tr><td>3</td><td class="stat">developing → develop</td><td>Parallel structure</td><td>The base verb must match "notice" and "revise" in the same list.</td></tr>
+          <tr><td>4</td><td class="stat">with → from</td><td>Dependent preposition</td><td>The collocation is "distinguish A from B".</td></tr>
+          <tr><td>5</td><td class="stat">add a connector</td><td>Clause linking</td><td>Two independent clauses cannot be joined by a comma alone. Accepted: "…feedback, but students…", "…feedback; students…", "…feedback. Students…".</td></tr>
+        </tbody>
+      </table>
+      <p class="stats-note">Transfer scoring: 0 / 1 / 2 per item against this key, 0–10 in total. Item 5 is accepted in any of the three forms that make the contrast explicit.</p>
     </div>
   </section>
 
